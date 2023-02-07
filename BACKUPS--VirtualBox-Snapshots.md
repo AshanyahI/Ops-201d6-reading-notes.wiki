@@ -1,4 +1,4 @@
-NOTES: 201
+Ashanyah Israel 2/7/23
 
 BACKUPS
 
@@ -60,7 +60,7 @@ It’s gonna do the copy and pasting to get hub
 ￼
 ￼
 ￼
-￼
+<￼pics>
 ￼
 ￼
 To save everything: command s to save (then the white dot will go away… no auto save)
