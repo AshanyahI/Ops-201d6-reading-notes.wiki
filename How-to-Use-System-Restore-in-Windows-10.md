@@ -1,3 +1,6 @@
+Ashanyah Israel
+2/6/2023
+
 SITE: https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131
 
 If System Restore did not correct the problem, you can either a) repeat the steps above, choosing an even older restore point, assuming one is available, or b) continue troubleshooting the problem.
