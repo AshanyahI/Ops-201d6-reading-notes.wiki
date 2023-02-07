@@ -52,3 +52,93 @@ they need to be paired up when your in a graphical environment (GUI=graphical us
 $ = short hand for preboot environment
 
 DEMO.......
+
+using the UBUNTU machine
+then place the settings:
+
+Create a virtual machine
+
+change to bridged 
+after it opens the server:
+ubuntu server
+no configure / say yes
+over write the entire hard drive that was just created
+pic a user name
+reuse the same easy password that ill use for all my VMs (write my password in the discription section)
+X install open server / no SSH keys
+
+move past all - it will start installing the system
+
+> next step !! important !!
+once gets to install complete messaqe
+let the screen hang out for a bit until its done and it will automatically
+start shutting itself down and when it says "remove the media" to reboot then I can "power off the Machine" 
+
+Next>
+ REBOOT
+
+it will and present ubuntu login text version
+you will be in the shell of a VM (this is not a terminal emulator because you have to have a GUI to have that)
+
+NEXT: open WINDOWS 10 but do it on MC (install VS code on my home computer)
+"download VS code"/ choose operating system
+
+open the download in downloads file/ open the .EXE file and accept all the agreements to complete and hit finish
+
+WELCOME TO VS (I think I already have VS CODE INSTALLED)
+
+VS CODE is an IDE (integrate level g?)
+
+
+to CONNECTZ VS CODE TO OUR VM
+ search "remote - ssh"
+double click and install / close the market place and the window
+
+go to> VS code command pallet
+the PROMT = interface point in an interface command system
+we want to use the new extension we address with was "REMOTE" and it will populate all the option
+choose: "connect ssh host"
+and type in the same command "ssh ashanyah@10.0.025"
+
+choose where we want to save it
+C: "drive:"
+
+check to see if the new location is there in the drop down box
+it will start to install
+
+-->
+
+open BUILT in TERMINAL in new VS window
+
+apt update (checks for updates in the references in the repos in the code that's already there)
+SUDO command (make them do it)
+
+Run::>
+SUDO apt update
+
+it will do its thing...
+
+if it needs to install got then run->
+RUN::>
+sudo apt install git
+(if git is already there/installed then it won't do anything)
+
+RUN::> git clone https://github.com/ashanyahi/ops.....
+
+this will "clone down" the repo made titles "CODE CHALLENGE" that was created in Github already
+
+REMOTE: its called origin/main
+LOCAL: its called main (might see master also mean main too)
+
+--
+command : git add README.md
+if we have multiple changes then you : git add .
+. (refers to the directory that we are currently in)
+.. (refers the directory above the directory we are currently in
+
+git status (shows what's in there)
+
+////
+
+2 ways to do a commit
+
