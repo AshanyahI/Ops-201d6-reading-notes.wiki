@@ -19,9 +19,7 @@ COMMANDS ARE INSTRUCTIONS THAT HAVE A NAME:
 any command that I can tun I but in a box and put a name on it and then I can run it...
 you have to tell bash what to do by
 writing "BASH" (like its a Butler)
-![IMG_CAC0AB5E60BF-1](https://user-
-
-images.githubusercontent.com/124545448/217903639-51fcad89-0cd6-4bd8-98e2-7c888d9c245c.jpeg)
+![IMG_CAC0AB5E60BF-1](https://user-images.githubusercontent.com/124545448/217903639-51fcad89-0cd6-4bd8-98e2-7c888d9c245c.jpeg)
 
 How do we write a FUNCTION in BASH?
  
