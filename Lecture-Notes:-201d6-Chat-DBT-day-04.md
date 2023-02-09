@@ -1,5 +1,9 @@
 Ashanyah Israel 2/9/2023
 
+SUMMARY:
+Ok today the first part of the lecture was not clicking in my brain at all ;;; I have a strong suspicion that its because I'm a hands on learner and I have not put my "hands on" lab 01 yet (which intros to BASH). So when I tackle it this weekend to catch up I will begin to connect the dots.  As for the 2nd part of the lecture I understanding the concepts of how to problems solve but I knowing myself and how I process things Ive always had the desire and need to know "the why" in my process for learning and understanding.   I believe this natural drive to understand the process will help me to learn the "HOW" and this added education will give me the skills to be much more proficient in my ability towards discovery analyzation solving and record keeping of Problem solving. Zack really broke everything down even deeper then the initial video that was embeded in the reading note for day 04.
+
+
 ChatDPT:
 
 What is it? > a Viral AI text generator , its a chatbot  made by an OpenAI
