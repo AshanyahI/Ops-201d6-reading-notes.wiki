@@ -114,4 +114,99 @@ Server message Block
 SAMBA 
 - Linux app
 - Implements SMB 
+-----------
+
+BEHAVIOR INTERVIEW QUESTIONS:
+Mondays career assignment pre talk (start it on the weekend)
+
+Preparing us for aspects of interviewing:
+
+What are Behavioral Interview questions?
+
+Questions assigned to test how I would behave in certain situations:
+   - Often starts with "TELL ME ABOUT A TIME WHEN"
+   - Trick for me to know / S.T.A.R. METHOD
+
+Situation: setting the scene (describe job location context the situation took place in),    Task: explain the situation of change that happened, 
+Action: describe the action I took, 
+Result: what came from the action
+
+RECOMMENDATION:
+
+Build up a stock pile of situations that I can pull from in my work history
+that way these can apply to many different type of questions./ apply to different type of things
+
+- also note any situation in you work life
+  Situation:I point out a problem that would be coming due to a change the company wanted to make
+  Task: Explain how I handled the situation
+  Action: the action I took to rectify
+  Result: Outcome
+
+Find one story that happened in my life that covers all these bullet points
+- These situation example don't have to all be examples from work:
+Sports team, 
+Non tech job, 
+Family life issue (family is the team)
+
+When Im answering these question I have a lot of power B.I.Q.
+
+I can change the perimeters within the scope of the question they ask/ its a back and forth exchange...I can ask for clarification to questions by giving them a choice, they don't just want to hear about your successes. 
+
+They want to hear about when you messed up also:
+Because it also shows your human character in the story telling.
+
+When He screws something up did I solve it or did I try to hide it from his manager (but give management and team a chance to troubleshoot together.
+
+I can continue that conversation by saying does that answer what you want to know/ or do you need more context to the situation?
+
+Anytime you can make the interview more like a conversation and less like a grilling session the interviewer is gonna like me
+
+I also want to see me volunterable: but demonstrate how I can learn;
+yes here if the failure but here's what I learned from it.
+
+How do you handle failure, being looked over.
+
+
+TIME MANAGEMENT QUESTIONS:
+showing how I behave in the culture - am I going to fit in there culture?
+
+THEY NEED ME TO KNOW SOME FUNDAMENTALS
+KNOW THAT IM TEACHABLE
+NOT A JERK
+
+CODE CHALLENGE 05:
+
+it has several things that we have not covered a lot.
+
+Look at my saved link in slack / on how to kill a process:
+kill it with its>> PID number
+
+1st:
+
+ps aux > command : which lets us see the list of currently running programs 
+
+
+LOOPS/ condition
+
+Evaluating an Expression/
+
+Expression:
+True Statement
+Lying statement
+
+When I evaluate the expression as TRUE or FALSE.
+
+Boolean Values ; is a type of information that is true or false/ BINARY LOGIC
+on or off
+true or not true
+1 or O
+Exists or does not exist
+
+1. 1 on true exist
+2. 0 off false not exist
+
+input_var= "1"
+give user the option to change that variable:
+read input_var
+if (input_var=="1")
 
