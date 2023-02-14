@@ -1,7 +1,15 @@
 ASHANYAH ISRAEL 2/13/23
 
 Firewalls & AntiVirus Systems (Windows)
+
+I learned today on day 6 about Windows Firewalls and Security Tools which used to be Control Settings.  I learned that Control Settings is old and more detailed oriented and can be faster for technical users to navigate through to get to what they need: on the other hand Security Tool box's more "user friendly" profile is newer and tends to be more general and intuitive geared toward the user navigation.  Also, although you find the many of the same options in both you may not be able to find some options in one or the other that match- once again the Control Settings Options gives you access to more options that are detailed towards the technical user whereas the other gives you the longer way around or may not be available to access there.  Control and Security settings give access to programs functions and processes and of course ability to lock/ allows between admin/ users and program function and processing itself like passwords and deletion of programs as well as troubleshooting processes of programs/ file that may be corrupted or missing.
+
+
+
+Firewalls are there to protect accessibility from the internet to the computer itself via a virtual barrier or wall that can transmit send/acceptance of packets of information and the ability to turn off the acceptance of packets back to the computer. There are two kinds of Firewalls: Stateful and stateless.  Stateless is the lesser of the two that don't come with the blocking of information pre set but can be turnon. It's less expensive to set up because its smaller and has no preset libraries. Whereall Stateful does have a preset library of settings that are preditermined barriers written to allow or disallow information to get through the send/receive wall. It is already predetermined and set therefore its a larger file and more expensive.
+
 SEE SCREEN SHOTS
+as references
 
 <img width="1680" alt="Screen Shot 2023-02-13 at 11 49 49 AM" src="https://user-images.githubusercontent.com/124545448/218566234-aa1d29e5-215d-459a-8281-b33e3504e6c4.png">
 
