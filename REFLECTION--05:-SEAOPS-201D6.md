@@ -8,6 +8,33 @@ I learned today on day 6 about Windows Firewalls and Settings Tools which used t
 
 Firewalls are there to protect accessibility from the internet to the computer itself via a virtual barrier or wall that can transmit send/acceptance of packets of information and the ability to turn off the acceptance of packets back to the computer. There are two kinds of Firewalls: Stateful and stateless.  Stateless is the lesser of the two that don't come with the blocking of information pre set but can be turnon. It's less expensive to set up because its smaller and has no preset libraries. Whereall Stateful does have a preset library of settings that are preditermined barriers written to allow or disallow information to get through the send/receive wall. It is already predetermined and set therefore its a larger file and more expensive.
 
+LASTLY, the Anti virus piece has many working cogs that go hand in hand.Types of Antivirus Determinations highlighted below and can be summed up in 3 categories signature based protection (looks for specific code), behavioral based protection (looks for patterns), and Hueristic (suspicious behaviors/ too large or coming from an untrustworthy IP address.
+
+1. SIGNATURE BASED PROTECTION:
+
+It compares the pattern with a huge database of known values
+how? - its call by HASH VALUE
+- you can run it through >>a unique number 1k<< (file size 2gb) but the algorithm is larger but it puts it into small pieces
+
+A virus has to be known and then recognized on the same code
+- if one line of code is changed in a known code than that can still be let through
+
+2. BEHAVIORAL BASED PROTECTION
+- Static Heuritic --> Patterns (looking for static patterns)
+   secured code
+   use of certain libraries / TOOLS the code might bring with it
+
+3. DYNAMIC HEURISTIC --> BEHAVIORS THAT ARE KNOWN TO BE SUSPECT
+ - too much RAM
+ - trustworthy connection to IP's
+
+INANA (Internet Association that controls network address and how they are assignment)
+ - they maintain a database of the port registry system for the whole internet
+
+(WIKIPEDIA tells you who/company assigned to each port)
+
+
+
 SEE SCREEN SHOTS
 as references
 
