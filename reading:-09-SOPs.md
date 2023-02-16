@@ -1,0 +1,19 @@
+ASHANYAH ISRAEL 2/16/23
+
+Article site:
+https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx
+
+
+AN SOP or Standard Operating Procedure is necessary in the daily operation for business to maintain flow and operation of business procedures in relation: SOP will always need to be maintained and updated so as not to become useless. It need the following attributes: readable, consumable, understandable, and measurable.
+
+These attributes are detailed in the following guidelines (5):
+
+Keep it simple : it needs to be trainable to the audience that will be using the procedures as a guide to maintain the daily workflow.
+
+Portable: meaning you can apply the same "what,when and why" no matter what application/tool in use
+
+flowcharts: use of charts is to present another way for users to comprehend the process besides reading about it
+
+Consistency: use of a consistent template/ format style to present the information will make it more easily consumable because they can rely on the same pattern of dissemination
+
+Cater: to your audience by regularly consulting about the usability of the SOP form the users
