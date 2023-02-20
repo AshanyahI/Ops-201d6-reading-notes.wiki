@@ -1,6 +1,6 @@
 Ashanyah Israel 2/7/23
 
-WAHT IS GIT?
+WHAT IS GIT?
 
 git is a Version Control System:
 
