@@ -1,4 +1,4 @@
-## ASHANYAH ISRAEL 2//21/23
+## ASHANYAH ISRAEL 2/21/23
  
 Sites:
 [Windows Registry Demystified]((https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/))][Windows Registry Demystified]((https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/))
