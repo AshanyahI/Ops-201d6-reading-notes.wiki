@@ -30,9 +30,15 @@ These core services are the building blocks of AWS and are the foundation for bu
 
 
 
-ASHANYAH ISRAEL
-EC2
-Amazon Elastic Compute Cloud (EC2) is a core service of Amazon Web Services (AWS) that provides scalable computing capacity in the cloud. With EC2, users can create and launch virtual machines (instances) in the cloud, which can be configured with a wide range of operating systems, applications, and services.
+
+***
+
+**EC2**
+**Amazon Elastic Compute Cloud (EC2) **is a core service of Amazon Web Services (AWS) that provides scalable computing capacity in the cloud. With EC2, users can create and launch virtual machines (instances) in the cloud, which can be configured with a wide range of operating systems, applications, and services.
+
+
+***
+
 
 Some of the key features and benefits of EC2 include:
 
