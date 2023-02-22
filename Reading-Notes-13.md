@@ -1,6 +1,9 @@
 ## Ashanyah Israel 2/22/23
 
 
+### THINGS I WANT TO KNOW MORE ABOUT:
+### I want to become well versed in all these this with a good working applicable knowledge and understanding so I can build and expand my prowess in this topic and come day add my own invention into the knowledge base.
+
 SITE:Article Written by Jozef Jarosciak
 
 
