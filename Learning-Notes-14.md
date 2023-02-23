@@ -77,4 +77,24 @@ data restoration
 safety and Backups 
 
 
+***
+
+**"Process Explorer"** is like take manager but a whole lot more powerful
+- it can go into greater detain about processes and subprocesses which would help us see malware more actively
+
+
+****"Windirstat"
+Idea of Disk Consumption
+
+****"CPU Z (IQ)"
+better idea/ look into what it is doing
+
+PART 4: Secure Configuration
+Make sure the firewall is on (document that)
+is there something that should ne turned off (document that)
+
+NOTES: I learned that I should always answer the questions in the lab because they are generally answerable without even being done with the lab.
+
+
+
 
