@@ -63,3 +63,14 @@ Forking a repository will allow you to make changes to another repository withou
 Each repository on GitHub is owned by a person or an organization. You can interact with the people, repositories, and organizations by connecting and following them on GitHub. For more information, see "[Be social](https://docs.github.com/en/articles/be-social)."
 
 GitHub has a great support community where you can ask for help and talk to people from around the world. Join the conversation on [GitHub Community](https://github.com/orgs/community/discussions).
+
+VS CODE:
+https://code.visualstudio.com/docs
+
+VS Code (Visual Studio Code) is a free and open-source code editor developed by Microsoft. It is designed to provide a lightweight and efficient coding environment for developers across different platforms, including Windows, macOS, and Linux.
+
+The editor comes with a wide range of features, including syntax highlighting, debugging, intelligent code completion, source control, and support for various programming languages, extensions, and plugins. It also includes a built-in terminal, which enables developers to execute commands directly from the editor.
+
+One of the most significant advantages of VS Code is its extensibility, which allows developers to customize their coding environment with extensions and plugins that cater to their specific needs. Additionally, it integrates well with other Microsoft tools such as Azure, Visual Studio, and GitHub.
+
+Overall, VS Code is a popular choice among developers due to its robust feature set, flexibility, and ease of use.
