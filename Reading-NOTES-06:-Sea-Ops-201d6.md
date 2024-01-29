@@ -46,3 +46,8 @@ Regular updates and patches: Keeping software and systems updated is akin to mai
 Backup and recovery plans: Having backups of important data ensures resilience against loss or theft, similar to keeping duplicates or insurance for valuable items.
 Awareness and education: Understanding common threats and practicing caution, such as avoiding suspicious links or emails, parallels being mindful of potential risks in physical environments.
 These strategies aim to mitigate risks, protect assets, and maintain a sense of security in both physical and digital realms.
+
+
+***
+
+https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/
