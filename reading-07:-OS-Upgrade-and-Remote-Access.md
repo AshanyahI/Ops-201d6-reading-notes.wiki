@@ -1,6 +1,6 @@
 # reading 07: OS Upgrade and Remote Access
 
-****### ASHANYAH ISRAEL 2/6/24
+### ASHANYAH ISRAEL 2/6/24
 
 [What is Powershell Attach?](https://www.youtube.com/watch?v=fe5Mbszdu9M)
 
